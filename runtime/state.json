@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "started_at": "2026-01-09T13:36:11.805120+05:30",
+    "last_tick_at": "2026-01-09T14:42:10.974344+05:30",
+    "market_day": "2026-01-09",
+    "status": "RUNNING"
+  },
+  "symbols": {
+    "NIFTY": {
+      "symbol": "NIFTY",
+      "ltp_symbol": "NSE:NIFTY 50",
+      "fut_tradingsymbol": "NIFTY26JANFUT",
+      "lot_size": 65,
+      "or_high": 26031.6,
+      "or_low": 25957.1,
+      "long_level": 26044.615799999996,
+      "short_level": 25944.12145,
+      "position": {
+        "status": "OPEN",
+        "side": "short",
+        "qty": 130,
+        "entry_price": 25694.260120000003,
+        "sl": 25745.648640240004,
+        "tp": 25604.330209580003,
+        "trail": 25668.745450000002,
+        "last_price": 25630.3,
+        "unrealized_pnl": 8314.815600000438
+      },
+      "stats": {
+        "trades": 0,
+        "wins": 0,
+        "losses": 0,
+        "net_pnl": 0.0
+      }
+    },
+    "BANKNIFTY": {
+      "symbol": "BANKNIFTY",
+      "ltp_symbol": "NSE:NIFTY BANK",
+      "fut_tradingsymbol": "BANKNIFTY26JANFUT",
+      "lot_size": 30,
+      "or_high": 59930.4,
+      "or_low": 59750,
+      "long_level": 59960.3652,
+      "short_level": 59720.125,
+      "position": {
+        "status": "OPEN",
+        "side": "short",
+        "qty": 60,
+        "entry_price": 59270.1436,
+        "sl": 59388.6838872,
+        "tp": 59062.6980974,
+        "trail": 59248.689925,
+        "last_price": 59174.4,
+        "unrealized_pnl": 5744.616000000096
+      },
+      "stats": {
+        "trades": 0,
+        "wins": 0,
+        "losses": 0,
+        "net_pnl": 0.0
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "run_meta": {
+    "market_day": "2026-01-09",
+    "started_at": "2026-01-09T13:36:11.805120+05:30",
+    "ended_at": "2026-01-09T14:42:13.391594+05:30",
+    "status": "RUNNING",
+    "strategy": "ORB",
+    "risk_per_trade_inr": 10000.0,
+    "poll_seconds": 2.0,
+    "symbols": [
+      "NIFTY",
+      "BANKNIFTY"
+    ]
+  },
+  "trades": [],
+  "events_count": 1767
+}
